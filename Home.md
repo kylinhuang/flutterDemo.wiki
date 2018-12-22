@@ -1,5 +1,8 @@
 Welcome to the flutter wiki!
 
+# 基本控件
+* [Text]()
+
 # Image
 * [flutter_svg](https://github.com/kylinhuang/flutterDemo/wiki/Flutter-SVG)
 
