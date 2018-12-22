@@ -5,6 +5,8 @@ Welcome to the flutter wiki!
 
 # Icon
 * [google material Icons](https://github.com/kylinhuang/flutterDemo/wiki/Flutter-Icon---google--material-Icons)
+* [font_awesome_flutter](https://github.com/kylinhuang/flutterDemo/wiki/Icon---font_awesome_flutter)
+
 
 # Flutter Project
 * [flutter Project list](https://itsallwidgets.com/)
