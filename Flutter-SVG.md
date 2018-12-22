@@ -6,6 +6,9 @@ how to use svg img in flutter
 
 [flutter_svg dartlang](https://pub.dartlang.org/packages/flutter_svg)
 
+[flutter_svg github](https://github.com/dnfield/flutter_svg)
+
+
 ## use flutter_svg
 
 Read the documentation add dependencies and add svg images
