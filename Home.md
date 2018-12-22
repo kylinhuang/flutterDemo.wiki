@@ -13,7 +13,7 @@ Welcome to the flutter wiki!
 
 
 # Flutter 适配
-[flutter_ScreenUtil](https://github.com/OpenFlutter/flutter_ScreenUtil)
+[flutter_ScreenUtil](https://pub.dartlang.org/packages/flutter_screenutil)
 
 
 # Flutter Project
