@@ -11,6 +11,11 @@ Welcome to the flutter wiki!
 * [font_awesome_flutter](https://github.com/kylinhuang/flutterDemo/wiki/Icon---font_awesome_flutter)
 
 
+
+# Flutter 适配
+[flutter_ScreenUtil](https://github.com/OpenFlutter/flutter_ScreenUtil)
+
+
 # Flutter Project
 * [flutter Project list](https://itsallwidgets.com/)
 
