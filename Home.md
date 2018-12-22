@@ -1,7 +1,7 @@
 Welcome to the flutter wiki!
 
 # Image
-* [flutter_svg](https://github.com/dnfield/flutter_svg)
+* [flutter_svg](https://github.com/kylinhuang/flutterDemo/wiki/Flutter-SVG)
 
 
 # Flutter Project
